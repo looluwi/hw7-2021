@@ -93,12 +93,16 @@ document.getElementById("slider").addEventListener("input", function() {
 
 //old school
 document.getElementById("vintage").addEventListener("click", function() {
+	//I asked Claude about a reference from W3Schools that referred to CSS and Javascript,
+	//Learning about classList helped
 	console.log("Old School");
-	video.style.filter = "grayscale(100%)";
+	video.classList.add("oldSchool");
 });
 
 //original
 document.getElementById("orig").addEventListener("click", function() {
+	//I asked Claude about a reference from W3Schools that referred to CSS and Javascript,
+	//Learning about classList helped
 	console.log("Old School");
-	video.style.filter = "grayscale(0%)";
+	video.classList.remove("oldSchool");
 });
