@@ -81,7 +81,11 @@ document.getElementById("mute").addEventListener("click", function() {
 document.getElementById("slider").addEventListener("input", function() {
 	//I learned from Claude and then double-confirmed with W3Schools
 	//that .value returns a numeric value of the input that i was trying to select
-	video.volume = video.volume * (document.getElementById("slider").value / 100);
+	
+	let percentage = document.getElementById("slider").value;
+	video.volume = percentage / 100;
+	let display = video.volume * 100;
+	document.getElementById("volume").innerHTML = display + "%";
 	console.log(video.volume);
 }
 
